@@ -1,8 +1,8 @@
 {
-  "version": "0.3.2",
-  "url": "https://github.com/qwdnb/y-updates/releases/download/v0.3.2/Y-win32-x64.zip",
-  "sha256": "CF9D26653F6F02C7A552CEFDABD1C1811E726EBDDB68BCD406707529986691E8",
-  "size": 164293335,
-  "notes": "内置更新器：概览页新增「版本」卡片，检查更新 → 下载 → SHA-256 校验 → 退出后自动替换并重启。\n更新源默认读站点根目录的 update.json，可以在卡片里改成 CloudBase / COS 地址；启动后会静默检查一次。\n更新失败自动回滚到旧目录，配置和数据（%APPDATA%）不受影响；只接受比当前更高的版本。",
-  "publishedAt": "2026-11-26"
+  "version": "0.3.4",
+  "url": "https://github.com/qwdnb/y-updates/releases/download/v0.3.4/Y-win32-x64.zip",
+  "sha256": "75E460A18672E8EED2AA929FE5C1C496C5F941655AE3CAAF20A3250FF0379818",
+  "size": 164306431,
+  "notes": "侧栏底部换成你的资料卡：点一下进设置页，光标直接落在「称呼」上，保存后侧栏名字立刻跟着变。\n连接页改成仿 Coopanion 的反向 WS / 正向 WS 双模式，可选 SnowLuma、NapCatQQ 或自定义 OneBot v11，切换后自动保存并重启网关。\n新增「更新日志」页；界面去掉说明性文案，只留操作和状态。\n关闭窗口常驻托盘；「检查更新」移到设置页，和版本号放在一起。",
+  "publishedAt": "2026-12-08"
 }
